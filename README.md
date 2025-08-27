@@ -24,12 +24,20 @@ This version includes the **user’s real photo/avatar**, adding a personalized 
 ## 📂 Folder Structure
 
 portfolio/
+
 │
+
 ├── images/                 # Contains all images including the avatar
+
+
 │   └── profile.jpg
+
 │
+
 ├── index.html              # Main HTML structure
+
 ├── style.css               # Tailwind CSS via CDN (if any additional custom styling)
+
 └── README.md               # Project overview and instructions
 
 
