@@ -1,6 +1,7 @@
 # Masango Dewheretsoko — Personal Portfolio
 
-A responsive, single-page developer portfolio showcasing 40 curated projects from [github.com/Masngo](https://github.com/Masngo) across **AI & Agents**, **Web & Full-Stack**, **Data & ML**, and **Security & DevOps**.
+A responsive, single-page developer portfolio showcasing 40 curated projects from 
+https://github.com/Masngo across **AI & Agents**, **Web & Full-Stack**, **Data & ML**, and **Security & DevOps**.
 
 ## Live Demo
 - **Portfolio:** https://masango831.github.io/My_Personal_Portifolio/
@@ -28,8 +29,7 @@ A responsive, single-page developer portfolio showcasing 40 curated projects fro
 ## Getting Started
 1. **Clone the repository**
    ```bash
-   git clone [https://github.com/Masango831/My_Personal_Portifolio.git](https://github.com/Masango831/My_Personal_Portifolio.git)
-
+   git clone https://github.com/Masango831/My_Personal_Portifolio.git
 cd My_Personal_Portifolio
 start index.html
 
