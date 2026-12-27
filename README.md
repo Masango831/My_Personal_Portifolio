@@ -14,6 +14,19 @@ Check out my interactive portfolio featuring curated repositories, tabbed naviga
 - **Source Code:** https://github.com/Masango831/My_Personal_Portifolio/
 
 
+## Portfolio & Links
+[![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-Masango.dev-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://masango831.github.io/My_Personal_Portifolio/)
+[![Source Repo](https://img.shields.io/badge/Repo-My__Personal__Portifolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Masango831/My_Personal_Portifolio)
+[![Contact Form](https://img.shields.io/badge/Contact-Formspree-E53935?style=for-the-badge&logo=gmail&logoColor=white)](https://masango831.github.io/My_Personal_Portifolio/#contact)
+
+### External Profiles
+[![GitHub Masngo](https://img.shields.io/badge/GitHub-Masngo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Masngo)
+[![GitHub Masango763](https://img.shields.io/badge/GitHub-Masango763-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Masango763)
+[![Devpost](https://img.shields.io/badge/Devpost-dewhemasango-003E54?style=flat-square&logo=devpost&logoColor=white)](https://devpost.com/dewhemasango)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+
+
+
 ## Screenshots
 *Responsive desktop view*
 ![Portfolio Screenshot - Desktop](My_Personal_Portfolio/images/desktop.PNG)
