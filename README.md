@@ -7,6 +7,12 @@ https://github.com/Masngo across **AI & Agents**, **Web & Full-Stack**, **Data &
 - **Portfolio:** https://masango831.github.io/My_Personal_Portifolio/
 - **GitHub:** https://github.com/Masngo
 - **LinkedIn:** https://www.linkedin.com/in/masango-dewheretsoko-5ba182148
+- 
+- ## Portfolio
+Check out my interactive portfolio featuring curated repositories, tabbed navigation, and a live contact form:
+- **Live Site:** [Masango.dev] https://masango831.github.io/My_Personal_Portifolio/
+- **Source Code:** https://github.com/Masango831/My_Personal_Portifolio/
+
 
 ## Screenshots
 *Responsive desktop view*
