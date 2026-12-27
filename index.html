@@ -3,187 +3,220 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
+    <title>Masango Dewheretsoko — Portfolio</title>
     <script src="https://cdn.tailwindcss.com"></script>
   </head>
-  <body class="bg-white text-gray-800 font-sans scroll-smooth">
-    <nav class="bg-gray-800 text-white p-4 fixed top-0 w-full z-50">
+  <body class="bg-white text-gray-800 font-sans min-h-screen flex flex-col">
+    <nav class="bg-gray-800 text-white p-4 fixed top-0 w-full z-50 shadow">
       <div class="max-w-7xl mx-auto flex justify-between items-center">
-        <div class="text-xl font-bold">My Portfolio</div>
-        <ul class="flex space-x-4">
-          <li><a href="#home" class="hover:text-blue-300">Home</a></li>
-          <li><a href="#about" class="hover:text-blue-300">About</a></li>
-          <li><a href="#projects" class="hover:text-blue-300">Projects</a></li>
-          <li><a href="#contact" class="hover:text-blue-300">Contact</a></li>
+        <a href="#home" data-tab="home" class="nav-link text-xl font-bold"
+          >My Portfolio</a
+        >
+        <ul class="flex space-x-6 text-sm sm:text-base">
+          <li>
+            <a
+              href="#home"
+              data-tab="home"
+              class="nav-link hover:text-blue-300 transition"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a
+              href="#about"
+              data-tab="about"
+              class="nav-link hover:text-blue-300 transition"
+              >About</a
+            >
+          </li>
+          <li>
+            <a
+              href="#projects"
+              data-tab="projects"
+              class="nav-link hover:text-blue-300 transition"
+              >Projects</a
+            >
+          </li>
+          <li>
+            <a
+              href="#contact"
+              data-tab="contact"
+              class="nav-link hover:text-blue-300 transition"
+              >Contact</a
+            >
+          </li>
         </ul>
       </div>
     </nav>
-    <section
-      id="home"
-      class="h-screen flex items-center justify-center bg-gray-100 pt-20"
-    >
-      <div class="text-center space-y-4">
-        <img
-          src="My_Personal_Portfolio/images/avatar.jpeg"
-          alt="Your Photo"
-          class="mx-auto w-32 h-32 rounded-full shadow-lg"
-        />
-        <h1 class="text-4xl font-bold">Masango Dewheretsoko</h1>
-        <p class="text-xl text-gray-600">Web Developer & Designer</p>
-        <p class="italic text-blue-600">"Building digital dreams with code."</p>
-      </div>
-    </section>
-    <section id="about" class="py-16 bg-white">
-      <div class="max-w-5xl mx-auto px-4">
-        <h2 class="text-3xl font-bold mb-6 text-center">About Me</h2>
-        <div class="md:flex gap-10">
-          <div class="flex-1">
-            <p class="mb-4">
-              I am a passionate web developer with a love for building clean,
-              user-friendly websites.
-            </p>
-            <p>
-              My goal is to become a full-stack developer and contribute to
-              meaningful open-source projects.
-            </p>
-          </div>
-          <div class="flex-1 mt-6 md:mt-0">
-            <h3 class="text-xl font-semibold mb-2">Skills</h3>
-            <ul class="grid grid-cols-2 gap-2 text-sm">
-              <li class="bg-gray-100 p-2 rounded">HTML</li>
-              <li class="bg-gray-100 p-2 rounded">CSS</li>
-              <li class="bg-gray-100 p-2 rounded">JavaScript</li>
-              <li class="bg-gray-100 p-2 rounded">Tailwind CSS</li>
-            </ul>
+
+    <main class="flex-1 pt-16">
+      <!-- HOME -->
+      <section
+        id="home"
+        data-section="home"
+        class="page-section min-h-[calc(100vh-4rem)] flex items-center justify-center bg-gray-100"
+      >
+        <div class="text-center space-y-4 px-4 py-12">
+          <img
+            src="My_Personal_Portfolio/images/avatar.jpeg"
+            alt="Masango Dewheretsoko"
+            class="mx-auto w-32 h-32 rounded-full shadow-lg object-cover"
+          />
+          <h1 class="text-4xl font-bold">Masango Dewheretsoko</h1>
+          <p class="text-xl text-gray-600">
+            Software Engineer, Full-Stack & AI Builder
+          </p>
+          <p class="italic text-blue-600">
+            "Building digital dreams with code."
+          </p>
+          <div class="pt-4 flex justify-center gap-3">
+            <a
+              href="#projects"
+              data-tab="projects"
+              class="nav-link bg-blue-600 text-white px-5 py-2.5 rounded hover:bg-blue-700 transition font-medium"
+              >View Projects</a
+            >
+            <a
+              href="#contact"
+              data-tab="contact"
+              class="nav-link bg-white border border-gray-300 text-gray-800 px-5 py-2.5 rounded hover:bg-gray-50 transition font-medium"
+              >Contact Me</a
+            >
           </div>
         </div>
-      </div>
-    </section>
-    <section id="projects" class="py-16 bg-gray-50">
-      <div class="max-w-6xl mx-auto px-4">
-        <h2 class="text-3xl font-bold mb-6 text-center">Projects</h2>
-        <div class="grid md:grid-cols-3 gap-6">
-          <div
-            class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition hover:scale-105"
-          >
-            <img
-              src="My_Personal_Portfolio/images/project1.png"
-              alt="Project 1"
-              class="mb-4 rounded"
-            />
-            <h3 class="text-xl font-semibold">Portfolio Website</h3>
-            <p class="text-sm mb-2">
-              Built with HTML, Tailwind CSS. Showcases my work and resume.
-            </p>
-            <div class="flex space-x-4">
-              <a
-                href="https://github.com/yourusername/project1"
-                target="_blank"
-                class="text-blue-600 hover:underline"
-                >GitHub</a
-              >
-              <a
-                href="https://yourlinkedinprofile.com"
-                target="_blank"
-                class="text-blue-600 hover:underline"
-                >LinkedIn</a
-              >
+      </section>
+
+      <!-- ABOUT -->
+      <section
+        id="about"
+        data-section="about"
+        class="page-section hidden py-16 bg-white min-h-[calc(100vh-4rem)]"
+      >
+        <div class="max-w-5xl mx-auto px-4">
+          <h2 class="text-3xl font-bold mb-6 text-center">About Me</h2>
+          <div class="md:flex gap-10">
+            <div class="flex-1 space-y-4">
+              <p>
+                I am a software engineer based in Harare, Zimbabwe, focused on
+                full-stack web applications, AI agents, machine learning
+                pipelines, and developer tooling.
+              </p>
+              <p>
+                My goal is to build resilient, practical systems and contribute
+                to impactful software across health, agriculture, security, and
+                enterprise workflows.
+              </p>
             </div>
-          </div>
-          <div
-            class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition hover:scale-105"
-          >
-            <img
-              src="My_Personal_Portfolio/images/project2.png"
-              alt="Project 2"
-              class="mb-4 rounded"
-            />
-            <h3 class="text-xl font-semibold">ToDo App</h3>
-            <p class="text-sm mb-2">
-              A task manager app using JS and Tailwind CSS.
-            </p>
-            <div class="flex space-x-4">
-              <a
-                href="https://github.com/yourusername/project2"
-                target="_blank"
-                class="text-blue-600 hover:underline"
-                >GitHub</a
-              >
-              <a
-                href="https://yourlinkedinprofile.com"
-                target="_blank"
-                class="text-blue-600 hover:underline"
-                >LinkedIn</a
-              >
-            </div>
-          </div>
-          <div
-            class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition hover:scale-105"
-          >
-            <img
-              src="My_Personal_Portfolio/images/project3.png"
-              alt="Project 3"
-              class="mb-4 rounded"
-            />
-            <h3 class="text-xl font-semibold">Weather App</h3>
-            <p class="text-sm mb-2">
-              Real-time weather app using OpenWeather API.
-            </p>
-            <div class="flex space-x-4">
-              <a
-                href="https://github.com/yourusername/project3"
-                target="_blank"
-                class="text-blue-600 hover:underline"
-                >GitHub</a
-              >
-              <a
-                href="https://yourlinkedinprofile.com"
-                target="_blank"
-                class="text-blue-600 hover:underline"
-                >LinkedIn</a
-              >
+            <div class="flex-1 mt-6 md:mt-0">
+              <h3 class="text-xl font-semibold mb-2">Skills</h3>
+              <ul class="grid grid-cols-2 gap-2 text-sm">
+                <li class="bg-gray-100 p-2 rounded">Python & FastAPI</li>
+                <li class="bg-gray-100 p-2 rounded">TypeScript & React</li>
+                <li class="bg-gray-100 p-2 rounded">Node.js & Next.js</li>
+                <li class="bg-gray-100 p-2 rounded">
+                  PostgreSQL & MongoDB
+                </li>
+                <li class="bg-gray-100 p-2 rounded">
+                  Machine Learning & LightGBM
+                </li>
+                <li class="bg-gray-100 p-2 rounded">Docker & Terraform</li>
+                <li class="bg-gray-100 p-2 rounded">HTML & Tailwind CSS</li>
+                <li class="bg-gray-100 p-2 rounded">Flutter & Linux</li>
+              </ul>
             </div>
           </div>
         </div>
-      </div>
-    </section>
-    <section id="contact" class="py-16 bg-white">
-      <div class="max-w-xl mx-auto px-4">
-        <h2 class="text-3xl font-bold mb-6 text-center">Contact Me</h2>
-        <form class="space-y-4">
-          <input
-            type="text"
-            placeholder="Name"
-            class="w-full p-2 border rounded"
-            required
-          />
-          <input
-            type="email"
-            placeholder="Email"
-            class="w-full p-2 border rounded"
-            required
-          />
-          <textarea
-            placeholder="Message"
-            rows="4"
-            class="w-full p-2 border rounded"
-            required
-          ></textarea>
-          <button
-            type="submit"
-            class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700"
+      </section>
+
+      <!-- PROJECTS -->
+      <section
+        id="projects"
+        data-section="projects"
+        class="page-section hidden py-16 bg-gray-50 min-h-[calc(100vh-4rem)]"
+      >
+        <div class="max-w-6xl mx-auto px-4">
+          <div class="text-center mb-8">
+            <h2 class="text-3xl font-bold mb-2">Projects</h2>
+            <p class="text-sm text-gray-600">
+              <span id="project-count" class="font-semibold">40</span> curated
+              repositories from
+              <a
+                href="https://github.com/Masngo"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-blue-600 hover:underline"
+                >github.com/Masngo</a
+              >
+            </p>
+          </div>
+
+          <div
+            class="flex flex-col md:flex-row gap-4 justify-between items-center mb-8"
           >
-            Send Message
-          </button>
-        </form>
-      </div>
-    </section>
-    <footer class="text-center p-4 bg-gray-800 text-white mt-10">
-      &copy; 2025 Masango Dewheretsoko. All rights reserved.
+            <div id="filter-buttons" class="flex flex-wrap gap-2"></div>
+            <input
+              id="project-search"
+              type="search"
+              placeholder="Search repositories..."
+              class="w-full md:w-72 p-2 border rounded bg-white text-sm"
+            />
+          </div>
+
+          <div id="projects-grid" class="grid md:grid-cols-3 gap-6"></div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section
+        id="contact"
+        data-section="contact"
+        class="page-section hidden py-16 bg-white min-h-[calc(100vh-4rem)]"
+      >
+        <div class="max-w-xl mx-auto px-4">
+          <h2 class="text-3xl font-bold mb-6 text-center">Contact Me</h2>
+          <form id="contact-form" class="space-y-4">
+            <input
+              type="text"
+              placeholder="Name"
+              class="w-full p-2 border rounded"
+              required
+            />
+            <input
+              type="email"
+              placeholder="Email"
+              class="w-full p-2 border rounded"
+              required
+            />
+            <textarea
+              placeholder="Message"
+              rows="4"
+              class="w-full p-2 border rounded"
+              required
+            ></textarea>
+            <button
+              type="submit"
+              class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700"
+            >
+              Send Message
+            </button>
+          </form>
+          <p
+            id="contact-status"
+            class="hidden mt-4 text-sm text-green-700 bg-green-50 border border-green-200 p-3 rounded"
+          >
+            Thanks for reaching out! Your message has been prepared.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="text-center p-4 bg-gray-800 text-white">
+      © 2026 Masango Dewheretsoko. All rights reserved.
       <div class="mt-2">
         <a
           href="https://github.com/Masngo"
           target="_blank"
+          rel="noopener noreferrer"
           class="text-blue-300 hover:underline"
           >GitHub</a
         >
@@ -191,10 +224,424 @@
         <a
           href="https://www.linkedin.com/in/masango-dewheretsoko-5ba182148"
           target="_blank"
+          rel="noopener noreferrer"
           class="text-blue-300 hover:underline"
           >LinkedIn</a
         >
       </div>
     </footer>
+
+    <script>
+      const LINKEDIN_URL =
+        "https://www.linkedin.com/in/masango-dewheretsoko-5ba182148";
+
+      const PROJECTS = [
+        {
+          name: "Maize-Yield-Prediction-Using-Machine-Learning",
+          category: "Data & ML",
+          description:
+            "Predictive machine learning model estimating maize yield in Zimbabwe using data-driven agricultural methods.",
+          url: "https://github.com/Masngo/Maize-Yield-Prediction-Using-Machine-Learning",
+        },
+        {
+          name: "agri-impact-ledger",
+          category: "Data & ML",
+          description:
+            "International agricultural intelligence monorepo with ISO-3166 country packs, NASA POWER risk telemetry, and SHA-256 harvest ledgers.",
+          url: "https://github.com/Masngo/agri-impact-ledger",
+        },
+        {
+          name: "codegeist-decision-drift",
+          category: "AI & Agents",
+          description:
+            "Atlassian Forge app (Codegeist 2026) that detects Jira–Confluence decision drift using Teamwork Graph, Rovo Agent actions, and Atlassian MCP.",
+          url: "https://github.com/Masngo/codegeist-decision-drift",
+        },
+        {
+          name: "necro-ops",
+          category: "AI & Agents",
+          description:
+            "Kiroween 2026 resurrection tool that modernizes legacy code into clean Python with FastAPI, business-rule extraction, and property-based tests.",
+          url: "https://github.com/Masngo/necro-ops",
+        },
+        {
+          name: "nexusflow-ai",
+          category: "Web & Full-Stack",
+          description:
+            "Autonomous B2B treasury and invoicing engine powered by FastAPI, Streamlit, and PayPal Sandbox APIs.",
+          url: "https://github.com/Masngo/nexusflow-ai",
+        },
+        {
+          name: "aurastudio-enterprise",
+          category: "AI & Agents",
+          description:
+            "Autonomous multi-modal Skin-VTO agentic platform built for the YouCam API Hackathon.",
+          url: "https://github.com/Masngo/aurastudio-enterprise",
+        },
+        {
+          name: "sentrymesh-ai",
+          category: "AI & Agents",
+          description:
+            "Autonomous multi-agent incident response and code self-healing engine powered by NVIDIA Nemotron and Nebius Token Factory.",
+          url: "https://github.com/Masngo/sentrymesh-ai",
+        },
+        {
+          name: "omniinspect-ai",
+          category: "AI & Agents",
+          description:
+            "Autonomous industrial inspection platform built with OpenCV 5, AWS Graviton, and agentic workflows for OpenCV AI Competition 2026.",
+          url: "https://github.com/Masngo/omniinspect-ai",
+        },
+        {
+          name: "guardian-echo",
+          category: "AI & Agents",
+          description:
+            "Autonomous ElderCare and ambient safety ecosystem built with Ring, AWS Bedrock, and Model Context Protocol (MCP) for Alexa+.",
+          url: "https://github.com/Masngo/guardian-echo",
+        },
+        {
+          name: "ScriptDoctor-AI",
+          category: "AI & Agents",
+          description:
+            "Real-time screenplay fact checker and script doctor on Google Cloud Agent Builder, Gemini 3.5 Flash, and Parallel Search MCP.",
+          url: "https://github.com/Masngo/ScriptDoctor-AI",
+        },
+        {
+          name: "omnidata-webmcp",
+          category: "Data & ML",
+          description:
+            "Agent-native in-browser analytics studio using DuckDB WASM and WebMCP for The WebMCP Challenge 2026.",
+          url: "https://github.com/Masngo/omnidata-webmcp",
+        },
+        {
+          name: "cloud-sentry-fleet",
+          category: "Security & DevOps",
+          description:
+            "Autonomous, zero-trust multi-agent SRE fleet powered by Gemini 3.5 Flash and Google ADK for the All Things Agentic Hackathon.",
+          url: "https://github.com/Masngo/cloud-sentry-fleet",
+        },
+        {
+          name: "greenlight-ai",
+          category: "AI & Agents",
+          description:
+            "Autonomous studio orchestration engine built with Gemini Enterprise and MCP for the Agentic Cinema Hackathon.",
+          url: "https://github.com/Masngo/greenlight-ai",
+        },
+        {
+          name: "frameforge-ai",
+          category: "AI & Agents",
+          description:
+            "Autonomous VFX sandbox and render engine for Gemini multi-agent studios using Google Cloud Agent Builder and Replit MCP.",
+          url: "https://github.com/Masngo/frameforge-ai",
+        },
+        {
+          name: "hantashield",
+          category: "Security & DevOps",
+          description: "Security and monitoring repository on GitHub.",
+          url: "https://github.com/Masngo/hantashield",
+        },
+        {
+          name: "chitin-ai",
+          category: "AI & Agents",
+          description:
+            "Agentic memory for autonomous infrastructure remediation using CockroachDB distributed vector search and AWS Bedrock.",
+          url: "https://github.com/Masngo/chitin-ai",
+        },
+        {
+          name: "autonomix-ai",
+          category: "AI & Agents",
+          description:
+            "Autonomous execution service powered by FastAPI and the Google Gemini API.",
+          url: "https://github.com/Masngo/autonomix-ai",
+        },
+        {
+          name: "dataguard-agent",
+          category: "Security & DevOps",
+          description:
+            "Autonomous PII detection and remediation agent on DataHub that generates masked dbt models and governance tags.",
+          url: "https://github.com/Masngo/dataguard-agent",
+        },
+        {
+          name: "blaze-director",
+          category: "AI & Agents",
+          description:
+            "Multi-model generative media orchestration engine with Backblaze B2 storage and cryptographic asset provenance.",
+          url: "https://github.com/Masngo/blaze-director",
+        },
+        {
+          name: "geoforge-3d",
+          category: "Web & Full-Stack",
+          description:
+            "Interactive 3D geometry slicer and 2D blueprint modeling tool built with React and Three.js.",
+          url: "https://github.com/Masngo/geoforge-3d",
+        },
+        {
+          name: "resilinet-ai",
+          category: "Data & ML",
+          description:
+            "Impact-based early warning system translating climate raster telemetry into Swahili and Somali voice advisories for IGAD.",
+          url: "https://github.com/Masngo/resilinet-ai",
+        },
+        {
+          name: "CredentialVault-360",
+          category: "Security & DevOps",
+          description:
+            "Decentralized, tamper-proof credential verification system using Web3 and browser cryptography.",
+          url: "https://github.com/Masngo/CredentialVault-360",
+        },
+        {
+          name: "cortex-study-companion",
+          category: "AI & Agents",
+          description:
+            "AI study companion turning topics into diagrams, explanations, and adaptive practice powered by GPT-5.6.",
+          url: "https://github.com/Masngo/cortex-study-companion",
+        },
+        {
+          name: "parametric-micro-event-marketplace",
+          category: "Web & Full-Stack",
+          description:
+            "Decentralized parametric micro-insurance and event marketplace with automated telemetry validation and payouts.",
+          url: "https://github.com/Masngo/parametric-micro-event-marketplace",
+        },
+        {
+          name: "amazon_sales_data_analytics",
+          category: "Data & ML",
+          description:
+            "Sales analytics and exploratory data analysis repository.",
+          url: "https://github.com/Masngo/amazon_sales_data_analytics",
+        },
+        {
+          name: "grantmatch-ai",
+          category: "AI & Agents",
+          description:
+            "AI-powered funding intelligence platform connecting startups, students, NGOs, and researchers with grants and scholarships.",
+          url: "https://github.com/Masngo/grantmatch-ai",
+        },
+        {
+          name: "AgentConductor-AI",
+          category: "AI & Agents",
+          description:
+            "Enterprise AI orchestration platform unifying AI agents, UiPath RPA, and human-in-the-loop workflows via UiPath Maestro.",
+          url: "https://github.com/Masngo/AgentConductor-AI",
+        },
+        {
+          name: "neuronav",
+          category: "Web & Full-Stack",
+          description:
+            "Full-stack AI app built for Youth Code x AI Hackathon helping neurodiverse students with task breakdowns and coaching.",
+          url: "https://github.com/Masngo/neuronav",
+        },
+        {
+          name: "duo-orbit-architect",
+          category: "Security & DevOps",
+          description:
+            "AI-powered blast-radius analysis engine for Merge Request reviews using GitLab Orbit and Knowledge Graph intelligence.",
+          url: "https://github.com/Masngo/duo-orbit-architect",
+        },
+        {
+          name: "terraform-cicd-demo-",
+          category: "Security & DevOps",
+          description:
+            "Terraform and CI/CD demonstration automating cloud infrastructure deployment and management.",
+          url: "https://github.com/Masngo/terraform-cicd-demo-",
+        },
+        {
+          name: "LearnHubApp",
+          category: "Web & Full-Stack",
+          description:
+            "Flutter and Dart mobile learning platform designed for accessible digital education.",
+          url: "https://github.com/Masngo/LearnHubApp",
+        },
+        {
+          name: "Heart_disease_MediPredict-AI",
+          category: "Data & ML",
+          description:
+            "Machine learning repository for heart disease risk prediction.",
+          url: "https://github.com/Masngo/Heart_disease_MediPredict-AI",
+        },
+        {
+          name: "-backend-task-manager",
+          category: "Web & Full-Stack",
+          description:
+            "Task Manager REST API built with Node.js, Express, and MongoDB with authentication and task CRUD.",
+          url: "https://github.com/Masngo/-backend-task-manager",
+        },
+        {
+          name: "disease-prediction-app",
+          category: "Data & ML",
+          description:
+            "End-to-end Python and Flask machine learning application predicting diseases from symptoms.",
+          url: "https://github.com/Masngo/disease-prediction-app",
+        },
+        {
+          name: "vision-Ai-_cfar10_webapp",
+          category: "Data & ML",
+          description:
+            "Computer vision web application built around CIFAR-10 image classification.",
+          url: "https://github.com/Masngo/vision-Ai-_cfar10_webapp",
+        },
+        {
+          name: "flipkart-frontend",
+          category: "Web & Full-Stack",
+          description:
+            "Responsive React.js e-commerce frontend with browsing, auth, and cart flows.",
+          url: "https://github.com/Masngo/flipkart-frontend",
+        },
+        {
+          name: "Flipkart-Backend",
+          category: "Web & Full-Stack",
+          description:
+            "Backend service supporting the Flipkart e-commerce application.",
+          url: "https://github.com/Masngo/Flipkart-Backend",
+        },
+        {
+          name: "heart_failure_prediction_app",
+          category: "Data & ML",
+          description:
+            "Predictive modeling application for heart failure risk assessment.",
+          url: "https://github.com/Masngo/heart_failure_prediction_app",
+        },
+        {
+          name: "Nmap-bash-scanner",
+          category: "Security & DevOps",
+          description:
+            "Bash scripting utility for network reconnaissance with Nmap.",
+          url: "https://github.com/Masngo/Nmap-bash-scanner",
+        },
+        {
+          name: "Boston-Housing-Prices-Prediction",
+          category: "Data & ML",
+          description:
+            "Housing price prediction model using the California housing dataset.",
+          url: "https://github.com/Masngo/Boston-Housing-Prices-Prediction",
+        },
+      ];
+
+      const CATEGORIES = [
+        "All",
+        "AI & Agents",
+        "Web & Full-Stack",
+        "Data & ML",
+        "Security & DevOps",
+      ];
+
+      let activeCategory = "All";
+      let searchQuery = "";
+
+      const sections = document.querySelectorAll(".page-section");
+      const navLinks = document.querySelectorAll(".nav-link");
+      const gridEl = document.getElementById("projects-grid");
+      const filtersEl = document.getElementById("filter-buttons");
+      const searchEl = document.getElementById("project-search");
+      const countEl = document.getElementById("project-count");
+
+      function showTab(tabName) {
+        const valid = ["home", "about", "projects", "contact"];
+        const target = valid.includes(tabName) ? tabName : "home";
+
+        sections.forEach((sec) => {
+          sec.classList.toggle("hidden", sec.dataset.section !== target);
+        });
+
+        navLinks.forEach((link) => {
+          if (link.closest("ul")) {
+            link.classList.toggle("text-blue-300", link.dataset.tab === target);
+            link.classList.toggle("font-semibold", link.dataset.tab === target);
+          }
+        });
+
+        window.scrollTo({ top: 0, behavior: "instant" });
+      }
+
+      navLinks.forEach((link) => {
+        link.addEventListener("click", (e) => {
+          e.preventDefault();
+          const tab = link.dataset.tab;
+          history.replaceState(null, "", `#${tab}`);
+          showTab(tab);
+        });
+      });
+
+      window.addEventListener("hashchange", () => {
+        showTab(location.hash.replace("#", ""));
+      });
+
+      function renderFilters() {
+        filtersEl.innerHTML = CATEGORIES.map((cat) => {
+          const isActive = cat === activeCategory;
+          const classes = isActive
+            ? "bg-blue-600 text-white"
+            : "bg-white text-gray-700 border hover:bg-gray-100";
+          return `<button type="button" data-category="${cat}" class="filter-btn px-3 py-1.5 rounded text-sm font-medium transition ${classes}">${cat}</button>`;
+        }).join("");
+
+        filtersEl.querySelectorAll(".filter-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            activeCategory = btn.dataset.category;
+            renderFilters();
+            renderProjects();
+          });
+        });
+      }
+
+      function renderProjects() {
+        const q = searchQuery.trim().toLowerCase();
+        const filtered = PROJECTS.filter((p) => {
+          const matchesCat =
+            activeCategory === "All" || p.category === activeCategory;
+          const matchesQuery =
+            !q ||
+            p.name.toLowerCase().includes(q) ||
+            p.description.toLowerCase().includes(q) ||
+            p.category.toLowerCase().includes(q);
+          return matchesCat && matchesQuery;
+        });
+
+        countEl.textContent = filtered.length;
+
+        if (!filtered.length) {
+          gridEl.innerHTML =
+            '<p class="col-span-full text-center text-gray-500 py-8">No matching repositories found.</p>';
+          return;
+        }
+
+        gridEl.innerHTML = filtered
+          .map(
+            (p) => `
+          <div class="bg-white p-5 rounded-lg shadow hover:shadow-lg transition hover:-translate-y-0.5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="text-xs font-semibold px-2.5 py-0.5 rounded bg-blue-50 text-blue-600">${p.category}</span>
+              </div>
+              <h3 class="text-lg font-semibold break-words mb-2">${p.name}</h3>
+              <p class="text-sm text-gray-600 mb-4">${p.description}</p>
+            </div>
+            <div class="flex space-x-4 text-sm font-medium">
+              <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">GitHub</a>
+              <a href="${LINKEDIN_URL}" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">LinkedIn</a>
+            </div>
+          </div>
+        `
+          )
+          .join("");
+      }
+
+      searchEl.addEventListener("input", (e) => {
+        searchQuery = e.target.value;
+        renderProjects();
+      });
+
+      document
+        .getElementById("contact-form")
+        .addEventListener("submit", (e) => {
+          e.preventDefault();
+          document.getElementById("contact-status").classList.remove("hidden");
+          e.target.reset();
+        });
+
+      renderFilters();
+      renderProjects();
+      showTab(location.hash.replace("#", "") || "home");
+    </script>
   </body>
 </html>
